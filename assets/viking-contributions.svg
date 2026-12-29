@@ -67,6 +67,7 @@
 <rect x="121" y="78" width="10" height="10" rx="1.8" fill="#161b22"/>
 <rect x="121" y="91" width="10" height="10" rx="1.8" fill="#161b22"/>
 <rect x="121" y="91" width="10" height="10" rx="1.8" fill="#26a641">
+<animate attributeName="opacity"  values="1;1;0;0;1" keyTimes="0.000000;0.243292;0.250547;0.993199;1.000000" dur="22.06s" repeatCount="indefinite"/>
 </rect>
 <rect x="121" y="104" width="10" height="10" rx="1.8" fill="#161b22"/>
 <rect x="121" y="117" width="10" height="10" rx="1.8" fill="#161b22"/>
@@ -94,7 +95,7 @@
 <rect x="160" y="117" width="10" height="10" rx="1.8" fill="#161b22"/>
 <rect x="160" y="130" width="10" height="10" rx="1.8" fill="#161b22"/>
 <rect x="160" y="130" width="10" height="10" rx="1.8" fill="#39d353">
-<animate attributeName="opacity"  values="1;1;0;0;1" keyTimes="0.000000;0.943900;0.951105;0.993246;1.000000" dur="22.21s" repeatCount="indefinite"/>
+<animate attributeName="opacity"  values="1;1;0;0;1" keyTimes="0.000000;0.943511;0.950765;0.993199;1.000000" dur="22.06s" repeatCount="indefinite"/>
 </rect>
 <rect x="160" y="143" width="10" height="10" rx="1.8" fill="#161b22"/>
 <rect x="173" y="65" width="10" height="10" rx="1.8" fill="#161b22"/>
@@ -124,6 +125,7 @@
 <rect x="212" y="91" width="10" height="10" rx="1.8" fill="#161b22"/>
 <rect x="212" y="104" width="10" height="10" rx="1.8" fill="#161b22"/>
 <rect x="212" y="104" width="10" height="10" rx="1.8" fill="#0e4429">
+<animate attributeName="opacity"  values="1;1;0;0;1" keyTimes="0.000000;0.527124;0.534379;0.993199;1.000000" dur="22.06s" repeatCount="indefinite"/>
 </rect>
 <rect x="212" y="117" width="10" height="10" rx="1.8" fill="#161b22"/>
 <rect x="212" y="130" width="10" height="10" rx="1.8" fill="#161b22"/>
@@ -181,12 +183,10 @@
 </rect>
 <rect x="303" y="91" width="10" height="10" rx="1.8" fill="#161b22"/>
 <rect x="303" y="91" width="10" height="10" rx="1.8" fill="#0e4429">
-<animate attributeName="opacity"  values="1;1;0;0;1" keyTimes="0.000000;0.248503;0.255708;0.993246;1.000000" dur="22.21s" repeatCount="indefinite"/>
 </rect>
 <rect x="303" y="104" width="10" height="10" rx="1.8" fill="#161b22"/>
 <rect x="303" y="117" width="10" height="10" rx="1.8" fill="#161b22"/>
 <rect x="303" y="117" width="10" height="10" rx="1.8" fill="#0e4429">
-<animate attributeName="opacity"  values="1;1;0;0;1" keyTimes="0.000000;0.547492;0.554696;0.993246;1.000000" dur="22.21s" repeatCount="indefinite"/>
 </rect>
 <rect x="303" y="130" width="10" height="10" rx="1.8" fill="#161b22"/>
 <rect x="303" y="130" width="10" height="10" rx="1.8" fill="#39d353">
@@ -292,7 +292,7 @@
 </rect>
 <rect x="472" y="130" width="10" height="10" rx="1.8" fill="#161b22"/>
 <rect x="472" y="130" width="10" height="10" rx="1.8" fill="#26a641">
-<animate attributeName="opacity"  values="1;1;0;0;1" keyTimes="0.000000;0.835832;0.843036;0.993246;1.000000" dur="22.21s" repeatCount="indefinite"/>
+<animate attributeName="opacity"  values="1;1;0;0;1" keyTimes="0.000000;0.834694;0.841948;0.993199;1.000000" dur="22.06s" repeatCount="indefinite"/>
 </rect>
 <rect x="472" y="143" width="10" height="10" rx="1.8" fill="#161b22"/>
 <rect x="485" y="65" width="10" height="10" rx="1.8" fill="#161b22"/>
@@ -352,7 +352,6 @@
 <rect x="563" y="65" width="10" height="10" rx="1.8" fill="#161b22"/>
 <rect x="563" y="78" width="10" height="10" rx="1.8" fill="#161b22"/>
 <rect x="563" y="78" width="10" height="10" rx="1.8" fill="#0e4429">
-<animate attributeName="opacity"  values="1;1;0;0;1" keyTimes="0.000000;0.123325;0.130529;0.993246;1.000000" dur="22.21s" repeatCount="indefinite"/>
 </rect>
 <rect x="563" y="91" width="10" height="10" rx="1.8" fill="#161b22"/>
 <rect x="563" y="91" width="10" height="10" rx="1.8" fill="#006d32">
@@ -371,7 +370,7 @@
 <rect x="576" y="104" width="10" height="10" rx="1.8" fill="#161b22"/>
 <rect x="576" y="117" width="10" height="10" rx="1.8" fill="#161b22"/>
 <rect x="576" y="117" width="10" height="10" rx="1.8" fill="#0e4429">
-<animate attributeName="opacity"  values="1;1;0;0;1" keyTimes="0.000000;0.655560;0.662764;0.993246;1.000000" dur="22.21s" repeatCount="indefinite"/>
+<animate attributeName="opacity"  values="1;1;0;0;1" keyTimes="0.000000;0.653171;0.660426;0.993199;1.000000" dur="22.06s" repeatCount="indefinite"/>
 </rect>
 <rect x="576" y="130" width="10" height="10" rx="1.8" fill="#161b22"/>
 <rect x="576" y="130" width="10" height="10" rx="1.8" fill="#39d353">
@@ -380,13 +379,14 @@
 <rect x="589" y="65" width="10" height="10" rx="1.8" fill="#161b22"/>
 <rect x="589" y="78" width="10" height="10" rx="1.8" fill="#161b22"/>
 <rect x="589" y="78" width="10" height="10" rx="1.8" fill="#0e4429">
+<animate attributeName="opacity"  values="1;1;0;0;1" keyTimes="0.000000;0.117245;0.124500;0.993199;1.000000" dur="22.06s" repeatCount="indefinite"/>
 </rect>
 <rect x="589" y="91" width="10" height="10" rx="1.8" fill="#161b22"/>
 <rect x="589" y="91" width="10" height="10" rx="1.8" fill="#006d32">
 </rect>
 <rect x="589" y="104" width="10" height="10" rx="1.8" fill="#161b22"/>
 <rect x="589" y="104" width="10" height="10" rx="1.8" fill="#006d32">
-<animate attributeName="opacity"  values="1;1;0;0;1" keyTimes="0.000000;0.422313;0.429517;0.993246;1.000000" dur="22.21s" repeatCount="indefinite"/>
+<animate attributeName="opacity"  values="1;1;0;0;1" keyTimes="0.000000;0.418307;0.425561;0.993199;1.000000" dur="22.06s" repeatCount="indefinite"/>
 </rect>
 <rect x="589" y="117" width="10" height="10" rx="1.8" fill="#161b22"/>
 <rect x="589" y="117" width="10" height="10" rx="1.8" fill="#39d353">
@@ -401,6 +401,7 @@
 </rect>
 <rect x="602" y="91" width="10" height="10" rx="1.8" fill="#161b22"/>
 <rect x="602" y="91" width="10" height="10" rx="1.8" fill="#006d32">
+<animate attributeName="opacity"  values="1;1;0;0;1" keyTimes="0.000000;0.352110;0.359364;0.993199;1.000000" dur="22.06s" repeatCount="indefinite"/>
 </rect>
 <rect x="602" y="104" width="10" height="10" rx="1.8" fill="#161b22"/>
 <rect x="602" y="117" width="10" height="10" rx="1.8" fill="#161b22"/>
@@ -420,7 +421,6 @@
 </rect>
 <rect x="628" y="91" width="10" height="10" rx="1.8" fill="#161b22"/>
 <rect x="628" y="91" width="10" height="10" rx="1.8" fill="#0e4429">
-<animate attributeName="opacity"  values="1;1;0;0;1" keyTimes="0.000000;0.356571;0.363776;0.993246;1.000000" dur="22.21s" repeatCount="indefinite"/>
 </rect>
 <rect x="628" y="104" width="10" height="10" rx="1.8" fill="#161b22"/>
 <rect x="628" y="117" width="10" height="10" rx="1.8" fill="#161b22"/>
@@ -428,7 +428,7 @@
 </rect>
 <rect x="628" y="130" width="10" height="10" rx="1.8" fill="#161b22"/>
 <rect x="628" y="130" width="10" height="10" rx="1.8" fill="#006d32">
-<animate attributeName="opacity"  values="1;1;0;0;1" keyTimes="0.000000;0.736240;0.743444;0.993246;1.000000" dur="22.21s" repeatCount="indefinite"/>
+<animate attributeName="opacity"  values="1;1;0;0;1" keyTimes="0.000000;0.734411;0.741665;0.993199;1.000000" dur="22.06s" repeatCount="indefinite"/>
 </rect>
 <rect x="628" y="143" width="10" height="10" rx="1.8" fill="#161b22"/>
 <rect x="641" y="65" width="10" height="10" rx="1.8" fill="#161b22"/>
@@ -478,7 +478,6 @@
 <rect x="706" y="65" width="10" height="10" rx="1.8" fill="#161b22"/>
 <rect x="706" y="78" width="10" height="10" rx="1.8" fill="#161b22"/>
 <rect x="706" y="78" width="10" height="10" rx="1.8" fill="#0e4429">
-<animate attributeName="opacity"  values="1;1;0;0;1" keyTimes="0.000000;0.030619;0.037824;0.993246;1.000000" dur="22.21s" repeatCount="indefinite"/>
 </rect>
 <rect x="706" y="91" width="10" height="10" rx="1.8" fill="#161b22"/>
 <rect x="706" y="104" width="10" height="10" rx="1.8" fill="#161b22"/>
@@ -488,306 +487,309 @@
 <text x="719" y="38" font-size="9" fill="#8b949e" font-family="Arial, sans-serif">jan</text>
 <rect x="719" y="65" width="10" height="10" rx="1.8" fill="#161b22"/>
 <rect x="719" y="78" width="10" height="10" rx="1.8" fill="#161b22"/>
+<rect x="719" y="78" width="10" height="10" rx="1.8" fill="#0e4429">
+<animate attributeName="opacity"  values="1;1;0;0;1" keyTimes="0.000000;0.030832;0.038086;0.993199;1.000000" dur="22.06s" repeatCount="indefinite"/>
+</rect>
 <rect x="719" y="91" width="10" height="10" rx="1.8" fill="#161b22"/>
 <rect x="719" y="104" width="10" height="10" rx="1.8" fill="#161b22"/>
 <rect x="719" y="117" width="10" height="10" rx="1.8" fill="#161b22"/>
 <rect x="719" y="130" width="10" height="10" rx="1.8" fill="#161b22"/>
 <rect x="719" y="143" width="10" height="10" rx="1.8" fill="#161b22"/>
-<g transform="translate(696.60 68.60) scale(0.6000)">
+<g transform="translate(709.60 68.60) scale(0.6000)">
 <use href="#frame-impact" opacity="0">
-<animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0.000000;0.028593;0.036023;1.000000" dur="22.21s" repeatCount="indefinite"/>
+<animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0.000000;0.028791;0.036272;1.000000" dur="22.06s" repeatCount="indefinite"/>
 </use></g>
-<g transform="translate(698.52 70.52) scale(0.5200)">
+<g transform="translate(711.52 70.52) scale(0.5200)">
 <use href="#frame-break" opacity="0">
-<animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0.000000;0.036023;0.047730;1.000000" dur="22.21s" repeatCount="indefinite"/>
+<animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0.000000;0.036272;0.048061;1.000000" dur="22.06s" repeatCount="indefinite"/>
 </use></g>
-<g transform="translate(711.00 83.00)">
+<g transform="translate(724.00 83.00)">
 <rect x="-1" y="-1" width="2" height="2" fill="#82cfff">
-<animate attributeName="opacity" calcMode="discrete" values="0;0;1;0;0" keyTimes="0.000000;0.034672;0.036023;0.046379;1.000000" dur="22.21s" repeatCount="indefinite"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 0;-7 -5;0 0" keyTimes="0.000000;0.034672;0.046379;1.000000" dur="22.21s" repeatCount="indefinite"/>
+<animate attributeName="opacity" calcMode="discrete" values="0;0;1;0;0" keyTimes="0.000000;0.034912;0.036272;0.046701;1.000000" dur="22.06s" repeatCount="indefinite"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 0;-7 -5;0 0" keyTimes="0.000000;0.034912;0.046701;1.000000" dur="22.06s" repeatCount="indefinite"/>
 </rect>
 <rect x="-1" y="-1" width="2" height="2" fill="#d9f1ff">
-<animate attributeName="opacity" calcMode="discrete" values="0;0;1;0;0" keyTimes="0.000000;0.034672;0.036023;0.046379;1.000000" dur="22.21s" repeatCount="indefinite"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 0;6 -6;0 0" keyTimes="0.000000;0.034672;0.046379;1.000000" dur="22.21s" repeatCount="indefinite"/>
+<animate attributeName="opacity" calcMode="discrete" values="0;0;1;0;0" keyTimes="0.000000;0.034912;0.036272;0.046701;1.000000" dur="22.06s" repeatCount="indefinite"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 0;6 -6;0 0" keyTimes="0.000000;0.034912;0.046701;1.000000" dur="22.06s" repeatCount="indefinite"/>
 </rect>
 <rect x="-1" y="-1" width="2" height="2" fill="#65b7e6">
-<animate attributeName="opacity" calcMode="discrete" values="0;0;1;0;0" keyTimes="0.000000;0.034672;0.036023;0.046379;1.000000" dur="22.21s" repeatCount="indefinite"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 0;-5 7;0 0" keyTimes="0.000000;0.034672;0.046379;1.000000" dur="22.21s" repeatCount="indefinite"/>
+<animate attributeName="opacity" calcMode="discrete" values="0;0;1;0;0" keyTimes="0.000000;0.034912;0.036272;0.046701;1.000000" dur="22.06s" repeatCount="indefinite"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 0;-5 7;0 0" keyTimes="0.000000;0.034912;0.046701;1.000000" dur="22.06s" repeatCount="indefinite"/>
 </rect>
 <rect x="-1" y="-1" width="2" height="2" fill="#f4d56d">
-<animate attributeName="opacity" calcMode="discrete" values="0;0;1;0;0" keyTimes="0.000000;0.034672;0.036023;0.046379;1.000000" dur="22.21s" repeatCount="indefinite"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 0;7 6;0 0" keyTimes="0.000000;0.034672;0.046379;1.000000" dur="22.21s" repeatCount="indefinite"/>
+<animate attributeName="opacity" calcMode="discrete" values="0;0;1;0;0" keyTimes="0.000000;0.034912;0.036272;0.046701;1.000000" dur="22.06s" repeatCount="indefinite"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 0;7 6;0 0" keyTimes="0.000000;0.034912;0.046701;1.000000" dur="22.06s" repeatCount="indefinite"/>
 </rect>
 </g>
-<g transform="translate(553.60 68.60) scale(0.6000)">
+<g transform="translate(579.60 68.60) scale(0.6000)">
 <use href="#frame-impact" opacity="0">
-<animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0.000000;0.121298;0.128728;1.000000" dur="22.21s" repeatCount="indefinite"/>
+<animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0.000000;0.115205;0.122686;1.000000" dur="22.06s" repeatCount="indefinite"/>
 </use></g>
-<g transform="translate(555.52 70.52) scale(0.5200)">
+<g transform="translate(581.52 70.52) scale(0.5200)">
 <use href="#frame-break" opacity="0">
-<animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0.000000;0.128728;0.140435;1.000000" dur="22.21s" repeatCount="indefinite"/>
+<animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0.000000;0.122686;0.134475;1.000000" dur="22.06s" repeatCount="indefinite"/>
 </use></g>
-<g transform="translate(568.00 83.00)">
+<g transform="translate(594.00 83.00)">
 <rect x="-1" y="-1" width="2" height="2" fill="#82cfff">
-<animate attributeName="opacity" calcMode="discrete" values="0;0;1;0;0" keyTimes="0.000000;0.127377;0.128728;0.139085;1.000000" dur="22.21s" repeatCount="indefinite"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 0;-7 -5;0 0" keyTimes="0.000000;0.127377;0.139085;1.000000" dur="22.21s" repeatCount="indefinite"/>
+<animate attributeName="opacity" calcMode="discrete" values="0;0;1;0;0" keyTimes="0.000000;0.121326;0.122686;0.133115;1.000000" dur="22.06s" repeatCount="indefinite"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 0;-7 -5;0 0" keyTimes="0.000000;0.121326;0.133115;1.000000" dur="22.06s" repeatCount="indefinite"/>
 </rect>
 <rect x="-1" y="-1" width="2" height="2" fill="#d9f1ff">
-<animate attributeName="opacity" calcMode="discrete" values="0;0;1;0;0" keyTimes="0.000000;0.127377;0.128728;0.139085;1.000000" dur="22.21s" repeatCount="indefinite"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 0;6 -6;0 0" keyTimes="0.000000;0.127377;0.139085;1.000000" dur="22.21s" repeatCount="indefinite"/>
+<animate attributeName="opacity" calcMode="discrete" values="0;0;1;0;0" keyTimes="0.000000;0.121326;0.122686;0.133115;1.000000" dur="22.06s" repeatCount="indefinite"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 0;6 -6;0 0" keyTimes="0.000000;0.121326;0.133115;1.000000" dur="22.06s" repeatCount="indefinite"/>
 </rect>
 <rect x="-1" y="-1" width="2" height="2" fill="#65b7e6">
-<animate attributeName="opacity" calcMode="discrete" values="0;0;1;0;0" keyTimes="0.000000;0.127377;0.128728;0.139085;1.000000" dur="22.21s" repeatCount="indefinite"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 0;-5 7;0 0" keyTimes="0.000000;0.127377;0.139085;1.000000" dur="22.21s" repeatCount="indefinite"/>
+<animate attributeName="opacity" calcMode="discrete" values="0;0;1;0;0" keyTimes="0.000000;0.121326;0.122686;0.133115;1.000000" dur="22.06s" repeatCount="indefinite"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 0;-5 7;0 0" keyTimes="0.000000;0.121326;0.133115;1.000000" dur="22.06s" repeatCount="indefinite"/>
 </rect>
 <rect x="-1" y="-1" width="2" height="2" fill="#f4d56d">
-<animate attributeName="opacity" calcMode="discrete" values="0;0;1;0;0" keyTimes="0.000000;0.127377;0.128728;0.139085;1.000000" dur="22.21s" repeatCount="indefinite"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 0;7 6;0 0" keyTimes="0.000000;0.127377;0.139085;1.000000" dur="22.21s" repeatCount="indefinite"/>
+<animate attributeName="opacity" calcMode="discrete" values="0;0;1;0;0" keyTimes="0.000000;0.121326;0.122686;0.133115;1.000000" dur="22.06s" repeatCount="indefinite"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 0;7 6;0 0" keyTimes="0.000000;0.121326;0.133115;1.000000" dur="22.06s" repeatCount="indefinite"/>
 </rect>
 </g>
-<g transform="translate(293.60 81.60) scale(0.6000)">
+<g transform="translate(111.60 81.60) scale(0.6000)">
 <use href="#frame-impact" opacity="0">
-<animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0.000000;0.246477;0.253907;1.000000" dur="22.21s" repeatCount="indefinite"/>
+<animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0.000000;0.241252;0.248733;1.000000" dur="22.06s" repeatCount="indefinite"/>
 </use></g>
-<g transform="translate(295.52 83.52) scale(0.5200)">
+<g transform="translate(113.52 83.52) scale(0.5200)">
 <use href="#frame-break" opacity="0">
-<animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0.000000;0.253907;0.265614;1.000000" dur="22.21s" repeatCount="indefinite"/>
+<animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0.000000;0.248733;0.260522;1.000000" dur="22.06s" repeatCount="indefinite"/>
 </use></g>
-<g transform="translate(308.00 96.00)">
+<g transform="translate(126.00 96.00)">
 <rect x="-1" y="-1" width="2" height="2" fill="#82cfff">
-<animate attributeName="opacity" calcMode="discrete" values="0;0;1;0;0" keyTimes="0.000000;0.252556;0.253907;0.264263;1.000000" dur="22.21s" repeatCount="indefinite"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 0;-7 -5;0 0" keyTimes="0.000000;0.252556;0.264263;1.000000" dur="22.21s" repeatCount="indefinite"/>
+<animate attributeName="opacity" calcMode="discrete" values="0;0;1;0;0" keyTimes="0.000000;0.247373;0.248733;0.259161;1.000000" dur="22.06s" repeatCount="indefinite"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 0;-7 -5;0 0" keyTimes="0.000000;0.247373;0.259161;1.000000" dur="22.06s" repeatCount="indefinite"/>
 </rect>
 <rect x="-1" y="-1" width="2" height="2" fill="#d9f1ff">
-<animate attributeName="opacity" calcMode="discrete" values="0;0;1;0;0" keyTimes="0.000000;0.252556;0.253907;0.264263;1.000000" dur="22.21s" repeatCount="indefinite"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 0;6 -6;0 0" keyTimes="0.000000;0.252556;0.264263;1.000000" dur="22.21s" repeatCount="indefinite"/>
+<animate attributeName="opacity" calcMode="discrete" values="0;0;1;0;0" keyTimes="0.000000;0.247373;0.248733;0.259161;1.000000" dur="22.06s" repeatCount="indefinite"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 0;6 -6;0 0" keyTimes="0.000000;0.247373;0.259161;1.000000" dur="22.06s" repeatCount="indefinite"/>
 </rect>
 <rect x="-1" y="-1" width="2" height="2" fill="#65b7e6">
-<animate attributeName="opacity" calcMode="discrete" values="0;0;1;0;0" keyTimes="0.000000;0.252556;0.253907;0.264263;1.000000" dur="22.21s" repeatCount="indefinite"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 0;-5 7;0 0" keyTimes="0.000000;0.252556;0.264263;1.000000" dur="22.21s" repeatCount="indefinite"/>
+<animate attributeName="opacity" calcMode="discrete" values="0;0;1;0;0" keyTimes="0.000000;0.247373;0.248733;0.259161;1.000000" dur="22.06s" repeatCount="indefinite"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 0;-5 7;0 0" keyTimes="0.000000;0.247373;0.259161;1.000000" dur="22.06s" repeatCount="indefinite"/>
 </rect>
 <rect x="-1" y="-1" width="2" height="2" fill="#f4d56d">
-<animate attributeName="opacity" calcMode="discrete" values="0;0;1;0;0" keyTimes="0.000000;0.252556;0.253907;0.264263;1.000000" dur="22.21s" repeatCount="indefinite"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 0;7 6;0 0" keyTimes="0.000000;0.252556;0.264263;1.000000" dur="22.21s" repeatCount="indefinite"/>
+<animate attributeName="opacity" calcMode="discrete" values="0;0;1;0;0" keyTimes="0.000000;0.247373;0.248733;0.259161;1.000000" dur="22.06s" repeatCount="indefinite"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 0;7 6;0 0" keyTimes="0.000000;0.247373;0.259161;1.000000" dur="22.06s" repeatCount="indefinite"/>
 </rect>
 </g>
-<g transform="translate(618.60 81.60) scale(0.6000)">
+<g transform="translate(592.60 81.60) scale(0.6000)">
 <use href="#frame-impact" opacity="0">
-<animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0.000000;0.354545;0.361975;1.000000" dur="22.21s" repeatCount="indefinite"/>
+<animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0.000000;0.350069;0.357551;1.000000" dur="22.06s" repeatCount="indefinite"/>
 </use></g>
-<g transform="translate(620.52 83.52) scale(0.5200)">
+<g transform="translate(594.52 83.52) scale(0.5200)">
 <use href="#frame-break" opacity="0">
-<animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0.000000;0.361975;0.373682;1.000000" dur="22.21s" repeatCount="indefinite"/>
+<animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0.000000;0.357551;0.369339;1.000000" dur="22.06s" repeatCount="indefinite"/>
 </use></g>
-<g transform="translate(633.00 96.00)">
+<g transform="translate(607.00 96.00)">
 <rect x="-1" y="-1" width="2" height="2" fill="#82cfff">
-<animate attributeName="opacity" calcMode="discrete" values="0;0;1;0;0" keyTimes="0.000000;0.360624;0.361975;0.372331;1.000000" dur="22.21s" repeatCount="indefinite"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 0;-7 -5;0 0" keyTimes="0.000000;0.360624;0.372331;1.000000" dur="22.21s" repeatCount="indefinite"/>
+<animate attributeName="opacity" calcMode="discrete" values="0;0;1;0;0" keyTimes="0.000000;0.356190;0.357551;0.367979;1.000000" dur="22.06s" repeatCount="indefinite"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 0;-7 -5;0 0" keyTimes="0.000000;0.356190;0.367979;1.000000" dur="22.06s" repeatCount="indefinite"/>
 </rect>
 <rect x="-1" y="-1" width="2" height="2" fill="#d9f1ff">
-<animate attributeName="opacity" calcMode="discrete" values="0;0;1;0;0" keyTimes="0.000000;0.360624;0.361975;0.372331;1.000000" dur="22.21s" repeatCount="indefinite"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 0;6 -6;0 0" keyTimes="0.000000;0.360624;0.372331;1.000000" dur="22.21s" repeatCount="indefinite"/>
+<animate attributeName="opacity" calcMode="discrete" values="0;0;1;0;0" keyTimes="0.000000;0.356190;0.357551;0.367979;1.000000" dur="22.06s" repeatCount="indefinite"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 0;6 -6;0 0" keyTimes="0.000000;0.356190;0.367979;1.000000" dur="22.06s" repeatCount="indefinite"/>
 </rect>
 <rect x="-1" y="-1" width="2" height="2" fill="#65b7e6">
-<animate attributeName="opacity" calcMode="discrete" values="0;0;1;0;0" keyTimes="0.000000;0.360624;0.361975;0.372331;1.000000" dur="22.21s" repeatCount="indefinite"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 0;-5 7;0 0" keyTimes="0.000000;0.360624;0.372331;1.000000" dur="22.21s" repeatCount="indefinite"/>
+<animate attributeName="opacity" calcMode="discrete" values="0;0;1;0;0" keyTimes="0.000000;0.356190;0.357551;0.367979;1.000000" dur="22.06s" repeatCount="indefinite"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 0;-5 7;0 0" keyTimes="0.000000;0.356190;0.367979;1.000000" dur="22.06s" repeatCount="indefinite"/>
 </rect>
 <rect x="-1" y="-1" width="2" height="2" fill="#f4d56d">
-<animate attributeName="opacity" calcMode="discrete" values="0;0;1;0;0" keyTimes="0.000000;0.360624;0.361975;0.372331;1.000000" dur="22.21s" repeatCount="indefinite"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 0;7 6;0 0" keyTimes="0.000000;0.360624;0.372331;1.000000" dur="22.21s" repeatCount="indefinite"/>
+<animate attributeName="opacity" calcMode="discrete" values="0;0;1;0;0" keyTimes="0.000000;0.356190;0.357551;0.367979;1.000000" dur="22.06s" repeatCount="indefinite"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 0;7 6;0 0" keyTimes="0.000000;0.356190;0.367979;1.000000" dur="22.06s" repeatCount="indefinite"/>
 </rect>
 </g>
 <g transform="translate(579.60 94.60) scale(0.6000)">
 <use href="#frame-impact" opacity="0">
-<animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0.000000;0.420287;0.427716;1.000000" dur="22.21s" repeatCount="indefinite"/>
+<animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0.000000;0.416267;0.423748;1.000000" dur="22.06s" repeatCount="indefinite"/>
 </use></g>
 <g transform="translate(581.52 96.52) scale(0.5200)">
 <use href="#frame-break" opacity="0">
-<animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0.000000;0.427716;0.439424;1.000000" dur="22.21s" repeatCount="indefinite"/>
+<animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0.000000;0.423748;0.435536;1.000000" dur="22.06s" repeatCount="indefinite"/>
 </use></g>
 <g transform="translate(594.00 109.00)">
 <rect x="-1" y="-1" width="2" height="2" fill="#82cfff">
-<animate attributeName="opacity" calcMode="discrete" values="0;0;1;0;0" keyTimes="0.000000;0.426365;0.427716;0.438073;1.000000" dur="22.21s" repeatCount="indefinite"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 0;-7 -5;0 0" keyTimes="0.000000;0.426365;0.438073;1.000000" dur="22.21s" repeatCount="indefinite"/>
+<animate attributeName="opacity" calcMode="discrete" values="0;0;1;0;0" keyTimes="0.000000;0.422388;0.423748;0.434176;1.000000" dur="22.06s" repeatCount="indefinite"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 0;-7 -5;0 0" keyTimes="0.000000;0.422388;0.434176;1.000000" dur="22.06s" repeatCount="indefinite"/>
 </rect>
 <rect x="-1" y="-1" width="2" height="2" fill="#d9f1ff">
-<animate attributeName="opacity" calcMode="discrete" values="0;0;1;0;0" keyTimes="0.000000;0.426365;0.427716;0.438073;1.000000" dur="22.21s" repeatCount="indefinite"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 0;6 -6;0 0" keyTimes="0.000000;0.426365;0.438073;1.000000" dur="22.21s" repeatCount="indefinite"/>
+<animate attributeName="opacity" calcMode="discrete" values="0;0;1;0;0" keyTimes="0.000000;0.422388;0.423748;0.434176;1.000000" dur="22.06s" repeatCount="indefinite"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 0;6 -6;0 0" keyTimes="0.000000;0.422388;0.434176;1.000000" dur="22.06s" repeatCount="indefinite"/>
 </rect>
 <rect x="-1" y="-1" width="2" height="2" fill="#65b7e6">
-<animate attributeName="opacity" calcMode="discrete" values="0;0;1;0;0" keyTimes="0.000000;0.426365;0.427716;0.438073;1.000000" dur="22.21s" repeatCount="indefinite"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 0;-5 7;0 0" keyTimes="0.000000;0.426365;0.438073;1.000000" dur="22.21s" repeatCount="indefinite"/>
+<animate attributeName="opacity" calcMode="discrete" values="0;0;1;0;0" keyTimes="0.000000;0.422388;0.423748;0.434176;1.000000" dur="22.06s" repeatCount="indefinite"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 0;-5 7;0 0" keyTimes="0.000000;0.422388;0.434176;1.000000" dur="22.06s" repeatCount="indefinite"/>
 </rect>
 <rect x="-1" y="-1" width="2" height="2" fill="#f4d56d">
-<animate attributeName="opacity" calcMode="discrete" values="0;0;1;0;0" keyTimes="0.000000;0.426365;0.427716;0.438073;1.000000" dur="22.21s" repeatCount="indefinite"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 0;7 6;0 0" keyTimes="0.000000;0.426365;0.438073;1.000000" dur="22.21s" repeatCount="indefinite"/>
+<animate attributeName="opacity" calcMode="discrete" values="0;0;1;0;0" keyTimes="0.000000;0.422388;0.423748;0.434176;1.000000" dur="22.06s" repeatCount="indefinite"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 0;7 6;0 0" keyTimes="0.000000;0.422388;0.434176;1.000000" dur="22.06s" repeatCount="indefinite"/>
 </rect>
 </g>
-<g transform="translate(293.60 107.60) scale(0.6000)">
+<g transform="translate(202.60 94.60) scale(0.6000)">
 <use href="#frame-impact" opacity="0">
-<animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0.000000;0.545465;0.552895;1.000000" dur="22.21s" repeatCount="indefinite"/>
+<animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0.000000;0.525084;0.532565;1.000000" dur="22.06s" repeatCount="indefinite"/>
 </use></g>
-<g transform="translate(295.52 109.52) scale(0.5200)">
+<g transform="translate(204.52 96.52) scale(0.5200)">
 <use href="#frame-break" opacity="0">
-<animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0.000000;0.552895;0.564602;1.000000" dur="22.21s" repeatCount="indefinite"/>
+<animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0.000000;0.532565;0.544354;1.000000" dur="22.06s" repeatCount="indefinite"/>
 </use></g>
-<g transform="translate(308.00 122.00)">
+<g transform="translate(217.00 109.00)">
 <rect x="-1" y="-1" width="2" height="2" fill="#82cfff">
-<animate attributeName="opacity" calcMode="discrete" values="0;0;1;0;0" keyTimes="0.000000;0.551544;0.552895;0.563252;1.000000" dur="22.21s" repeatCount="indefinite"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 0;-7 -5;0 0" keyTimes="0.000000;0.551544;0.563252;1.000000" dur="22.21s" repeatCount="indefinite"/>
+<animate attributeName="opacity" calcMode="discrete" values="0;0;1;0;0" keyTimes="0.000000;0.531205;0.532565;0.542994;1.000000" dur="22.06s" repeatCount="indefinite"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 0;-7 -5;0 0" keyTimes="0.000000;0.531205;0.542994;1.000000" dur="22.06s" repeatCount="indefinite"/>
 </rect>
 <rect x="-1" y="-1" width="2" height="2" fill="#d9f1ff">
-<animate attributeName="opacity" calcMode="discrete" values="0;0;1;0;0" keyTimes="0.000000;0.551544;0.552895;0.563252;1.000000" dur="22.21s" repeatCount="indefinite"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 0;6 -6;0 0" keyTimes="0.000000;0.551544;0.563252;1.000000" dur="22.21s" repeatCount="indefinite"/>
+<animate attributeName="opacity" calcMode="discrete" values="0;0;1;0;0" keyTimes="0.000000;0.531205;0.532565;0.542994;1.000000" dur="22.06s" repeatCount="indefinite"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 0;6 -6;0 0" keyTimes="0.000000;0.531205;0.542994;1.000000" dur="22.06s" repeatCount="indefinite"/>
 </rect>
 <rect x="-1" y="-1" width="2" height="2" fill="#65b7e6">
-<animate attributeName="opacity" calcMode="discrete" values="0;0;1;0;0" keyTimes="0.000000;0.551544;0.552895;0.563252;1.000000" dur="22.21s" repeatCount="indefinite"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 0;-5 7;0 0" keyTimes="0.000000;0.551544;0.563252;1.000000" dur="22.21s" repeatCount="indefinite"/>
+<animate attributeName="opacity" calcMode="discrete" values="0;0;1;0;0" keyTimes="0.000000;0.531205;0.532565;0.542994;1.000000" dur="22.06s" repeatCount="indefinite"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 0;-5 7;0 0" keyTimes="0.000000;0.531205;0.542994;1.000000" dur="22.06s" repeatCount="indefinite"/>
 </rect>
 <rect x="-1" y="-1" width="2" height="2" fill="#f4d56d">
-<animate attributeName="opacity" calcMode="discrete" values="0;0;1;0;0" keyTimes="0.000000;0.551544;0.552895;0.563252;1.000000" dur="22.21s" repeatCount="indefinite"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 0;7 6;0 0" keyTimes="0.000000;0.551544;0.563252;1.000000" dur="22.21s" repeatCount="indefinite"/>
+<animate attributeName="opacity" calcMode="discrete" values="0;0;1;0;0" keyTimes="0.000000;0.531205;0.532565;0.542994;1.000000" dur="22.06s" repeatCount="indefinite"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 0;7 6;0 0" keyTimes="0.000000;0.531205;0.542994;1.000000" dur="22.06s" repeatCount="indefinite"/>
 </rect>
 </g>
 <g transform="translate(566.60 107.60) scale(0.6000)">
 <use href="#frame-impact" opacity="0">
-<animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0.000000;0.653533;0.660963;1.000000" dur="22.21s" repeatCount="indefinite"/>
+<animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0.000000;0.651131;0.658612;1.000000" dur="22.06s" repeatCount="indefinite"/>
 </use></g>
 <g transform="translate(568.52 109.52) scale(0.5200)">
 <use href="#frame-break" opacity="0">
-<animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0.000000;0.660963;0.672670;1.000000" dur="22.21s" repeatCount="indefinite"/>
+<animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0.000000;0.658612;0.670401;1.000000" dur="22.06s" repeatCount="indefinite"/>
 </use></g>
 <g transform="translate(581.00 122.00)">
 <rect x="-1" y="-1" width="2" height="2" fill="#82cfff">
-<animate attributeName="opacity" calcMode="discrete" values="0;0;1;0;0" keyTimes="0.000000;0.659612;0.660963;0.671320;1.000000" dur="22.21s" repeatCount="indefinite"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 0;-7 -5;0 0" keyTimes="0.000000;0.659612;0.671320;1.000000" dur="22.21s" repeatCount="indefinite"/>
+<animate attributeName="opacity" calcMode="discrete" values="0;0;1;0;0" keyTimes="0.000000;0.657252;0.658612;0.669040;1.000000" dur="22.06s" repeatCount="indefinite"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 0;-7 -5;0 0" keyTimes="0.000000;0.657252;0.669040;1.000000" dur="22.06s" repeatCount="indefinite"/>
 </rect>
 <rect x="-1" y="-1" width="2" height="2" fill="#d9f1ff">
-<animate attributeName="opacity" calcMode="discrete" values="0;0;1;0;0" keyTimes="0.000000;0.659612;0.660963;0.671320;1.000000" dur="22.21s" repeatCount="indefinite"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 0;6 -6;0 0" keyTimes="0.000000;0.659612;0.671320;1.000000" dur="22.21s" repeatCount="indefinite"/>
+<animate attributeName="opacity" calcMode="discrete" values="0;0;1;0;0" keyTimes="0.000000;0.657252;0.658612;0.669040;1.000000" dur="22.06s" repeatCount="indefinite"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 0;6 -6;0 0" keyTimes="0.000000;0.657252;0.669040;1.000000" dur="22.06s" repeatCount="indefinite"/>
 </rect>
 <rect x="-1" y="-1" width="2" height="2" fill="#65b7e6">
-<animate attributeName="opacity" calcMode="discrete" values="0;0;1;0;0" keyTimes="0.000000;0.659612;0.660963;0.671320;1.000000" dur="22.21s" repeatCount="indefinite"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 0;-5 7;0 0" keyTimes="0.000000;0.659612;0.671320;1.000000" dur="22.21s" repeatCount="indefinite"/>
+<animate attributeName="opacity" calcMode="discrete" values="0;0;1;0;0" keyTimes="0.000000;0.657252;0.658612;0.669040;1.000000" dur="22.06s" repeatCount="indefinite"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 0;-5 7;0 0" keyTimes="0.000000;0.657252;0.669040;1.000000" dur="22.06s" repeatCount="indefinite"/>
 </rect>
 <rect x="-1" y="-1" width="2" height="2" fill="#f4d56d">
-<animate attributeName="opacity" calcMode="discrete" values="0;0;1;0;0" keyTimes="0.000000;0.659612;0.660963;0.671320;1.000000" dur="22.21s" repeatCount="indefinite"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 0;7 6;0 0" keyTimes="0.000000;0.659612;0.671320;1.000000" dur="22.21s" repeatCount="indefinite"/>
+<animate attributeName="opacity" calcMode="discrete" values="0;0;1;0;0" keyTimes="0.000000;0.657252;0.658612;0.669040;1.000000" dur="22.06s" repeatCount="indefinite"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 0;7 6;0 0" keyTimes="0.000000;0.657252;0.669040;1.000000" dur="22.06s" repeatCount="indefinite"/>
 </rect>
 </g>
 <g transform="translate(618.60 120.60) scale(0.6000)">
 <use href="#frame-impact" opacity="0">
-<animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0.000000;0.734214;0.741643;1.000000" dur="22.21s" repeatCount="indefinite"/>
+<animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0.000000;0.732371;0.739852;1.000000" dur="22.06s" repeatCount="indefinite"/>
 </use></g>
 <g transform="translate(620.52 122.52) scale(0.5200)">
 <use href="#frame-break" opacity="0">
-<animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0.000000;0.741643;0.753351;1.000000" dur="22.21s" repeatCount="indefinite"/>
+<animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0.000000;0.739852;0.751640;1.000000" dur="22.06s" repeatCount="indefinite"/>
 </use></g>
 <g transform="translate(633.00 135.00)">
 <rect x="-1" y="-1" width="2" height="2" fill="#82cfff">
-<animate attributeName="opacity" calcMode="discrete" values="0;0;1;0;0" keyTimes="0.000000;0.740292;0.741643;0.752000;1.000000" dur="22.21s" repeatCount="indefinite"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 0;-7 -5;0 0" keyTimes="0.000000;0.740292;0.752000;1.000000" dur="22.21s" repeatCount="indefinite"/>
+<animate attributeName="opacity" calcMode="discrete" values="0;0;1;0;0" keyTimes="0.000000;0.738491;0.739852;0.750280;1.000000" dur="22.06s" repeatCount="indefinite"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 0;-7 -5;0 0" keyTimes="0.000000;0.738491;0.750280;1.000000" dur="22.06s" repeatCount="indefinite"/>
 </rect>
 <rect x="-1" y="-1" width="2" height="2" fill="#d9f1ff">
-<animate attributeName="opacity" calcMode="discrete" values="0;0;1;0;0" keyTimes="0.000000;0.740292;0.741643;0.752000;1.000000" dur="22.21s" repeatCount="indefinite"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 0;6 -6;0 0" keyTimes="0.000000;0.740292;0.752000;1.000000" dur="22.21s" repeatCount="indefinite"/>
+<animate attributeName="opacity" calcMode="discrete" values="0;0;1;0;0" keyTimes="0.000000;0.738491;0.739852;0.750280;1.000000" dur="22.06s" repeatCount="indefinite"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 0;6 -6;0 0" keyTimes="0.000000;0.738491;0.750280;1.000000" dur="22.06s" repeatCount="indefinite"/>
 </rect>
 <rect x="-1" y="-1" width="2" height="2" fill="#65b7e6">
-<animate attributeName="opacity" calcMode="discrete" values="0;0;1;0;0" keyTimes="0.000000;0.740292;0.741643;0.752000;1.000000" dur="22.21s" repeatCount="indefinite"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 0;-5 7;0 0" keyTimes="0.000000;0.740292;0.752000;1.000000" dur="22.21s" repeatCount="indefinite"/>
+<animate attributeName="opacity" calcMode="discrete" values="0;0;1;0;0" keyTimes="0.000000;0.738491;0.739852;0.750280;1.000000" dur="22.06s" repeatCount="indefinite"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 0;-5 7;0 0" keyTimes="0.000000;0.738491;0.750280;1.000000" dur="22.06s" repeatCount="indefinite"/>
 </rect>
 <rect x="-1" y="-1" width="2" height="2" fill="#f4d56d">
-<animate attributeName="opacity" calcMode="discrete" values="0;0;1;0;0" keyTimes="0.000000;0.740292;0.741643;0.752000;1.000000" dur="22.21s" repeatCount="indefinite"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 0;7 6;0 0" keyTimes="0.000000;0.740292;0.752000;1.000000" dur="22.21s" repeatCount="indefinite"/>
+<animate attributeName="opacity" calcMode="discrete" values="0;0;1;0;0" keyTimes="0.000000;0.738491;0.739852;0.750280;1.000000" dur="22.06s" repeatCount="indefinite"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 0;7 6;0 0" keyTimes="0.000000;0.738491;0.750280;1.000000" dur="22.06s" repeatCount="indefinite"/>
 </rect>
 </g>
 <g transform="translate(462.60 120.60) scale(0.6000)">
 <use href="#frame-impact" opacity="0">
-<animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0.000000;0.833806;0.841235;1.000000" dur="22.21s" repeatCount="indefinite"/>
+<animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0.000000;0.832653;0.840134;1.000000" dur="22.06s" repeatCount="indefinite"/>
 </use></g>
 <g transform="translate(464.52 122.52) scale(0.5200)">
 <use href="#frame-break" opacity="0">
-<animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0.000000;0.841235;0.852943;1.000000" dur="22.21s" repeatCount="indefinite"/>
+<animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0.000000;0.840134;0.851923;1.000000" dur="22.06s" repeatCount="indefinite"/>
 </use></g>
 <g transform="translate(477.00 135.00)">
 <rect x="-1" y="-1" width="2" height="2" fill="#82cfff">
-<animate attributeName="opacity" calcMode="discrete" values="0;0;1;0;0" keyTimes="0.000000;0.839885;0.841235;0.851592;1.000000" dur="22.21s" repeatCount="indefinite"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 0;-7 -5;0 0" keyTimes="0.000000;0.839885;0.851592;1.000000" dur="22.21s" repeatCount="indefinite"/>
+<animate attributeName="opacity" calcMode="discrete" values="0;0;1;0;0" keyTimes="0.000000;0.838774;0.840134;0.850563;1.000000" dur="22.06s" repeatCount="indefinite"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 0;-7 -5;0 0" keyTimes="0.000000;0.838774;0.850563;1.000000" dur="22.06s" repeatCount="indefinite"/>
 </rect>
 <rect x="-1" y="-1" width="2" height="2" fill="#d9f1ff">
-<animate attributeName="opacity" calcMode="discrete" values="0;0;1;0;0" keyTimes="0.000000;0.839885;0.841235;0.851592;1.000000" dur="22.21s" repeatCount="indefinite"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 0;6 -6;0 0" keyTimes="0.000000;0.839885;0.851592;1.000000" dur="22.21s" repeatCount="indefinite"/>
+<animate attributeName="opacity" calcMode="discrete" values="0;0;1;0;0" keyTimes="0.000000;0.838774;0.840134;0.850563;1.000000" dur="22.06s" repeatCount="indefinite"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 0;6 -6;0 0" keyTimes="0.000000;0.838774;0.850563;1.000000" dur="22.06s" repeatCount="indefinite"/>
 </rect>
 <rect x="-1" y="-1" width="2" height="2" fill="#65b7e6">
-<animate attributeName="opacity" calcMode="discrete" values="0;0;1;0;0" keyTimes="0.000000;0.839885;0.841235;0.851592;1.000000" dur="22.21s" repeatCount="indefinite"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 0;-5 7;0 0" keyTimes="0.000000;0.839885;0.851592;1.000000" dur="22.21s" repeatCount="indefinite"/>
+<animate attributeName="opacity" calcMode="discrete" values="0;0;1;0;0" keyTimes="0.000000;0.838774;0.840134;0.850563;1.000000" dur="22.06s" repeatCount="indefinite"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 0;-5 7;0 0" keyTimes="0.000000;0.838774;0.850563;1.000000" dur="22.06s" repeatCount="indefinite"/>
 </rect>
 <rect x="-1" y="-1" width="2" height="2" fill="#f4d56d">
-<animate attributeName="opacity" calcMode="discrete" values="0;0;1;0;0" keyTimes="0.000000;0.839885;0.841235;0.851592;1.000000" dur="22.21s" repeatCount="indefinite"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 0;7 6;0 0" keyTimes="0.000000;0.839885;0.851592;1.000000" dur="22.21s" repeatCount="indefinite"/>
+<animate attributeName="opacity" calcMode="discrete" values="0;0;1;0;0" keyTimes="0.000000;0.838774;0.840134;0.850563;1.000000" dur="22.06s" repeatCount="indefinite"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 0;7 6;0 0" keyTimes="0.000000;0.838774;0.850563;1.000000" dur="22.06s" repeatCount="indefinite"/>
 </rect>
 </g>
 <g transform="translate(150.60 120.60) scale(0.6000)">
 <use href="#frame-impact" opacity="0">
-<animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0.000000;0.941874;0.949303;1.000000" dur="22.21s" repeatCount="indefinite"/>
+<animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0.000000;0.941471;0.948952;1.000000" dur="22.06s" repeatCount="indefinite"/>
 </use></g>
 <g transform="translate(152.52 122.52) scale(0.5200)">
 <use href="#frame-break" opacity="0">
-<animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0.000000;0.949303;0.961011;1.000000" dur="22.21s" repeatCount="indefinite"/>
+<animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0.000000;0.948952;0.960740;1.000000" dur="22.06s" repeatCount="indefinite"/>
 </use></g>
 <g transform="translate(165.00 135.00)">
 <rect x="-1" y="-1" width="2" height="2" fill="#82cfff">
-<animate attributeName="opacity" calcMode="discrete" values="0;0;1;0;0" keyTimes="0.000000;0.947953;0.949303;0.959660;1.000000" dur="22.21s" repeatCount="indefinite"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 0;-7 -5;0 0" keyTimes="0.000000;0.947953;0.959660;1.000000" dur="22.21s" repeatCount="indefinite"/>
+<animate attributeName="opacity" calcMode="discrete" values="0;0;1;0;0" keyTimes="0.000000;0.947592;0.948952;0.959380;1.000000" dur="22.06s" repeatCount="indefinite"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 0;-7 -5;0 0" keyTimes="0.000000;0.947592;0.959380;1.000000" dur="22.06s" repeatCount="indefinite"/>
 </rect>
 <rect x="-1" y="-1" width="2" height="2" fill="#d9f1ff">
-<animate attributeName="opacity" calcMode="discrete" values="0;0;1;0;0" keyTimes="0.000000;0.947953;0.949303;0.959660;1.000000" dur="22.21s" repeatCount="indefinite"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 0;6 -6;0 0" keyTimes="0.000000;0.947953;0.959660;1.000000" dur="22.21s" repeatCount="indefinite"/>
+<animate attributeName="opacity" calcMode="discrete" values="0;0;1;0;0" keyTimes="0.000000;0.947592;0.948952;0.959380;1.000000" dur="22.06s" repeatCount="indefinite"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 0;6 -6;0 0" keyTimes="0.000000;0.947592;0.959380;1.000000" dur="22.06s" repeatCount="indefinite"/>
 </rect>
 <rect x="-1" y="-1" width="2" height="2" fill="#65b7e6">
-<animate attributeName="opacity" calcMode="discrete" values="0;0;1;0;0" keyTimes="0.000000;0.947953;0.949303;0.959660;1.000000" dur="22.21s" repeatCount="indefinite"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 0;-5 7;0 0" keyTimes="0.000000;0.947953;0.959660;1.000000" dur="22.21s" repeatCount="indefinite"/>
+<animate attributeName="opacity" calcMode="discrete" values="0;0;1;0;0" keyTimes="0.000000;0.947592;0.948952;0.959380;1.000000" dur="22.06s" repeatCount="indefinite"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 0;-5 7;0 0" keyTimes="0.000000;0.947592;0.959380;1.000000" dur="22.06s" repeatCount="indefinite"/>
 </rect>
 <rect x="-1" y="-1" width="2" height="2" fill="#f4d56d">
-<animate attributeName="opacity" calcMode="discrete" values="0;0;1;0;0" keyTimes="0.000000;0.947953;0.949303;0.959660;1.000000" dur="22.21s" repeatCount="indefinite"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 0;7 6;0 0" keyTimes="0.000000;0.947953;0.959660;1.000000" dur="22.21s" repeatCount="indefinite"/>
+<animate attributeName="opacity" calcMode="discrete" values="0;0;1;0;0" keyTimes="0.000000;0.947592;0.948952;0.959380;1.000000" dur="22.06s" repeatCount="indefinite"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 0;7 6;0 0" keyTimes="0.000000;0.947592;0.959380;1.000000" dur="22.06s" repeatCount="indefinite"/>
 </rect>
 </g>
-<g id="viking-motion" transform="translate(659.00 45.16)">
-<animateTransform attributeName="transform" type="translate" values="659.00 45.16;693.00 45.16;693.00 45.16;586.00 45.16;586.00 45.16;586.00 37.16;586.00 37.16;586.00 58.16;326.00 58.16;326.00 58.16;615.00 58.16;615.00 58.16;615.00 50.16;615.00 50.16;615.00 71.16;612.00 71.16;612.00 71.16;612.00 63.16;612.00 63.16;612.00 84.16;326.00 84.16;326.00 84.16;563.00 84.16;563.00 84.16;563.00 76.16;563.00 76.16;563.00 97.16;615.00 97.16;615.00 97.16;495.00 97.16;495.00 97.16;183.00 97.16;183.00 97.16;157.00 97.16;157.00 97.16" keyTimes="0.000000;0.018011;0.054034;0.110717;0.146739;0.151242;0.157546;0.163850;0.235896;0.271918;0.343964;0.379986;0.384489;0.390793;0.397097;0.409705;0.445728;0.450230;0.456534;0.462838;0.534884;0.570906;0.642952;0.678974;0.683477;0.689781;0.696085;0.723632;0.759655;0.823224;0.859247;0.931292;0.967315;0.981088;1.000000" dur="22.21s" repeatCount="indefinite"/>
-<animate attributeName="opacity"  values="1;1;0;1" keyTimes="0.000000;0.987392;0.996398;1.000000" dur="22.21s" repeatCount="indefinite"/>
+<g id="viking-motion" transform="translate(672.00 45.16)">
+<animateTransform attributeName="transform" type="translate" values="672.00 45.16;706.00 45.16;706.00 45.16;612.00 45.16;612.00 45.16;612.00 37.16;612.00 37.16;612.00 58.16;144.00 58.16;144.00 58.16;589.00 58.16;589.00 58.16;589.00 50.16;589.00 50.16;589.00 71.16;576.00 71.16;576.00 71.16;235.00 71.16;235.00 71.16;235.00 63.16;235.00 63.16;235.00 84.16;563.00 84.16;563.00 84.16;563.00 76.16;563.00 76.16;563.00 97.16;615.00 97.16;615.00 97.16;495.00 97.16;495.00 97.16;183.00 97.16;183.00 97.16;157.00 97.16;157.00 97.16" keyTimes="0.000000;0.018136;0.054409;0.104550;0.140823;0.145357;0.151704;0.158052;0.230597;0.266869;0.339414;0.375687;0.380221;0.386569;0.392916;0.405612;0.441884;0.514429;0.550701;0.555236;0.561583;0.567931;0.640476;0.676748;0.681282;0.687630;0.693978;0.721715;0.757988;0.821998;0.858271;0.930816;0.967088;0.980957;1.000000" dur="22.06s" repeatCount="indefinite"/>
+<animate attributeName="opacity"  values="1;1;0;1" keyTimes="0.000000;0.987305;0.996373;1.000000" dur="22.06s" repeatCount="indefinite"/>
 <g id="viking-facing">
-<animateTransform attributeName="transform" type="scale" calcMode="discrete" values="1 1;-1 1;1 1;-1 1;1 1;-1 1;1 1" keyTimes="0.000000;0.054079;0.271963;0.397142;0.570951;0.759700;1.000000" dur="22.21s" repeatCount="indefinite"/>
+<animateTransform attributeName="transform" type="scale" calcMode="discrete" values="1 1;-1 1;1 1;-1 1;1 1;-1 1;1 1" keyTimes="0.000000;0.054454;0.266915;0.392962;0.567976;0.758033;1.000000" dur="22.06s" repeatCount="indefinite"/>
 <g transform="translate(-22.00 -6.16) scale(0.91666667)">
 <use href="#frame-idle_1" opacity="0">
-<animate attributeName="opacity" calcMode="discrete" values="0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0" keyTimes="0.000000;0.146739;0.149819;0.154953;0.160086;0.379986;0.383066;0.388199;0.393333;0.445728;0.448808;0.453941;0.459074;0.678974;0.682054;0.687188;0.692321;0.981088;1.000000" dur="22.21s" repeatCount="indefinite"/>
+<animate attributeName="opacity" calcMode="discrete" values="0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0" keyTimes="0.000000;0.140823;0.143924;0.149093;0.154261;0.375687;0.378788;0.383957;0.389126;0.550701;0.553803;0.558972;0.564140;0.676748;0.679850;0.685018;0.690187;0.980957;1.000000" dur="22.06s" repeatCount="indefinite"/>
 </use>
 <use href="#frame-idle_2" opacity="0">
-<animate attributeName="opacity" calcMode="discrete" values="0;1;0;1;0;1;0;1;0;0" keyTimes="0.000000;0.149819;0.154953;0.383066;0.388199;0.448808;0.453941;0.682054;0.687188;1.000000" dur="22.21s" repeatCount="indefinite"/>
+<animate attributeName="opacity" calcMode="discrete" values="0;1;0;1;0;1;0;1;0;0" keyTimes="0.000000;0.143924;0.149093;0.378788;0.383957;0.553803;0.558972;0.679850;0.685018;1.000000" dur="22.06s" repeatCount="indefinite"/>
 </use>
 <use href="#frame-walk_1" opacity="1">
-<animate attributeName="opacity" calcMode="discrete" values="1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1" keyTimes="0.000000;0.004953;0.054034;0.058987;0.073846;0.078800;0.093659;0.098612;0.160086;0.168803;0.183663;0.188616;0.203475;0.208428;0.223288;0.228241;0.271918;0.276871;0.291731;0.296684;0.311543;0.316496;0.331356;0.336309;0.393333;0.402050;0.459074;0.467791;0.482651;0.487604;0.502463;0.507416;0.522276;0.527229;0.570906;0.575860;0.590719;0.595672;0.610531;0.615484;0.630344;0.635297;0.692321;0.701038;0.715898;0.720851;0.759655;0.764608;0.779467;0.784420;0.799280;0.804233;0.819092;0.823224;0.859247;0.864200;0.879059;0.884012;0.898872;0.903825;0.918684;0.923637;0.967315;0.972268;1.000000" dur="22.21s" repeatCount="indefinite"/>
+<animate attributeName="opacity" calcMode="discrete" values="1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1" keyTimes="0.000000;0.004987;0.054409;0.059396;0.074359;0.079346;0.094308;0.099296;0.154261;0.163039;0.178002;0.182989;0.197952;0.202939;0.217902;0.222889;0.266869;0.271857;0.286819;0.291807;0.306769;0.311757;0.326719;0.331706;0.389126;0.397904;0.441884;0.446871;0.461834;0.466821;0.481784;0.486771;0.501734;0.506721;0.564140;0.572918;0.587881;0.592868;0.607831;0.612818;0.627780;0.632768;0.690187;0.698965;0.713928;0.718915;0.757988;0.762975;0.777938;0.782925;0.797888;0.802875;0.817838;0.821998;0.858271;0.863258;0.878221;0.883208;0.898170;0.903158;0.918120;0.923108;0.967088;0.972076;1.000000" dur="22.06s" repeatCount="indefinite"/>
 </use>
 <use href="#frame-walk_2" opacity="0">
-<animate attributeName="opacity" calcMode="discrete" values="0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;0" keyTimes="0.000000;0.004953;0.009906;0.058987;0.063940;0.078800;0.083753;0.098612;0.103565;0.168803;0.173756;0.188616;0.193569;0.208428;0.213381;0.228241;0.233194;0.276871;0.281824;0.296684;0.301637;0.316496;0.321449;0.336309;0.341262;0.402050;0.407003;0.467791;0.472745;0.487604;0.492557;0.507416;0.512370;0.527229;0.532182;0.575860;0.580813;0.595672;0.600625;0.615484;0.620438;0.635297;0.640250;0.701038;0.705991;0.720851;0.723632;0.764608;0.769561;0.784420;0.789373;0.804233;0.809186;0.864200;0.869153;0.884012;0.888965;0.903825;0.908778;0.923637;0.928590;0.972268;0.977221;1.000000" dur="22.21s" repeatCount="indefinite"/>
+<animate attributeName="opacity" calcMode="discrete" values="0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;0" keyTimes="0.000000;0.004987;0.009975;0.059396;0.064384;0.079346;0.084333;0.099296;0.104283;0.163039;0.168027;0.182989;0.187977;0.202939;0.207927;0.222889;0.227876;0.271857;0.276844;0.291807;0.296794;0.311757;0.316744;0.331706;0.336694;0.397904;0.402891;0.446871;0.451859;0.466821;0.471809;0.486771;0.491759;0.506721;0.511709;0.572918;0.577906;0.592868;0.597856;0.612818;0.617806;0.632768;0.637755;0.698965;0.703953;0.718915;0.721715;0.762975;0.767963;0.782925;0.787913;0.802875;0.807863;0.863258;0.868246;0.883208;0.888195;0.903158;0.908145;0.923108;0.928095;0.972076;0.977063;1.000000" dur="22.06s" repeatCount="indefinite"/>
 </use>
 <use href="#frame-walk_3" opacity="0">
-<animate attributeName="opacity" calcMode="discrete" values="0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;0" keyTimes="0.000000;0.009906;0.014859;0.063940;0.068893;0.083753;0.088706;0.103565;0.108518;0.173756;0.178710;0.193569;0.198522;0.213381;0.218334;0.233194;0.235896;0.281824;0.286778;0.301637;0.306590;0.321449;0.326403;0.341262;0.343964;0.407003;0.409705;0.472745;0.477698;0.492557;0.497510;0.512370;0.517323;0.532182;0.534884;0.580813;0.585766;0.600625;0.605578;0.620438;0.625391;0.640250;0.642952;0.705991;0.710945;0.769561;0.774514;0.789373;0.794326;0.809186;0.814139;0.869153;0.874106;0.888965;0.893919;0.908778;0.913731;0.928590;0.931292;0.977221;0.981088;1.000000" dur="22.21s" repeatCount="indefinite"/>
+<animate attributeName="opacity" calcMode="discrete" values="0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;0" keyTimes="0.000000;0.009975;0.014962;0.064384;0.069371;0.084333;0.089321;0.104283;0.104550;0.168027;0.173014;0.187977;0.192964;0.207927;0.212914;0.227876;0.230597;0.276844;0.281832;0.296794;0.301782;0.316744;0.321731;0.336694;0.339414;0.402891;0.405612;0.451859;0.456846;0.471809;0.476796;0.491759;0.496746;0.511709;0.514429;0.577906;0.582893;0.597856;0.602843;0.617806;0.622793;0.637755;0.640476;0.703953;0.708940;0.767963;0.772950;0.787913;0.792900;0.807863;0.812850;0.868246;0.873233;0.888195;0.893183;0.908145;0.913133;0.928095;0.930816;0.977063;0.980957;1.000000" dur="22.06s" repeatCount="indefinite"/>
 </use>
 <use href="#frame-walk_4" opacity="0">
-<animate attributeName="opacity" calcMode="discrete" values="0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;0" keyTimes="0.000000;0.014859;0.018011;0.068893;0.073846;0.088706;0.093659;0.108518;0.110717;0.178710;0.183663;0.198522;0.203475;0.218334;0.223288;0.286778;0.291731;0.306590;0.311543;0.326403;0.331356;0.477698;0.482651;0.497510;0.502463;0.517323;0.522276;0.585766;0.590719;0.605578;0.610531;0.625391;0.630344;0.710945;0.715898;0.774514;0.779467;0.794326;0.799280;0.814139;0.819092;0.874106;0.879059;0.893919;0.898872;0.913731;0.918684;1.000000" dur="22.21s" repeatCount="indefinite"/>
+<animate attributeName="opacity" calcMode="discrete" values="0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;0" keyTimes="0.000000;0.014962;0.018136;0.069371;0.074359;0.089321;0.094308;0.173014;0.178002;0.192964;0.197952;0.212914;0.217902;0.281832;0.286819;0.301782;0.306769;0.321731;0.326719;0.456846;0.461834;0.476796;0.481784;0.496746;0.501734;0.582893;0.587881;0.602843;0.607831;0.622793;0.627780;0.708940;0.713928;0.772950;0.777938;0.792900;0.797888;0.812850;0.817838;0.873233;0.878221;0.893183;0.898170;0.913133;0.918120;1.000000" dur="22.06s" repeatCount="indefinite"/>
 </use>
 <use href="#frame-attack_1" opacity="0">
-<animate attributeName="opacity" calcMode="discrete" values="0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;0" keyTimes="0.000000;0.018011;0.022514;0.110717;0.115220;0.235896;0.240398;0.343964;0.348466;0.409705;0.414208;0.534884;0.539387;0.642952;0.647455;0.723632;0.728135;0.823224;0.827727;0.931292;0.935795;1.000000" dur="22.21s" repeatCount="indefinite"/>
+<animate attributeName="opacity" calcMode="discrete" values="0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;0" keyTimes="0.000000;0.018136;0.022670;0.104550;0.109084;0.230597;0.235131;0.339414;0.343948;0.405612;0.410146;0.514429;0.518963;0.640476;0.645010;0.721715;0.726250;0.821998;0.826532;0.930816;0.935350;1.000000" dur="22.06s" repeatCount="indefinite"/>
 </use>
 <use href="#frame-attack_2" opacity="0">
-<animate attributeName="opacity" calcMode="discrete" values="0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;0" keyTimes="0.000000;0.022514;0.027467;0.115220;0.120173;0.240398;0.245351;0.348466;0.353420;0.414208;0.419161;0.539387;0.544340;0.647455;0.652408;0.728135;0.733088;0.827727;0.832680;0.935795;0.940748;1.000000" dur="22.21s" repeatCount="indefinite"/>
+<animate attributeName="opacity" calcMode="discrete" values="0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;0" keyTimes="0.000000;0.022670;0.027658;0.109084;0.114072;0.235131;0.240118;0.343948;0.348936;0.410146;0.415133;0.518963;0.523950;0.645010;0.649997;0.726250;0.731237;0.826532;0.831520;0.935350;0.940337;1.000000" dur="22.06s" repeatCount="indefinite"/>
 </use>
 <use href="#frame-attack_3" opacity="0">
-<animate attributeName="opacity" calcMode="discrete" values="0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;0" keyTimes="0.000000;0.027467;0.033771;0.120173;0.126477;0.245351;0.251655;0.353420;0.359723;0.419161;0.425465;0.544340;0.550644;0.652408;0.658712;0.733088;0.739392;0.832680;0.838984;0.940748;0.947052;1.000000" dur="22.21s" repeatCount="indefinite"/>
+<animate attributeName="opacity" calcMode="discrete" values="0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;0" keyTimes="0.000000;0.027658;0.034005;0.114072;0.120419;0.240118;0.246466;0.348936;0.355284;0.415133;0.421481;0.523950;0.530298;0.649997;0.656345;0.731237;0.737585;0.831520;0.837867;0.940337;0.946685;1.000000" dur="22.06s" repeatCount="indefinite"/>
 </use>
 <use href="#frame-attack_4" opacity="0">
-<animate attributeName="opacity" calcMode="discrete" values="0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;0" keyTimes="0.000000;0.033771;0.054034;0.126477;0.146739;0.251655;0.271918;0.359723;0.379986;0.425465;0.445728;0.550644;0.570906;0.658712;0.678974;0.739392;0.759655;0.838984;0.859247;0.947052;0.967315;1.000000" dur="22.21s" repeatCount="indefinite"/>
+<animate attributeName="opacity" calcMode="discrete" values="0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;1;0;0" keyTimes="0.000000;0.034005;0.054409;0.120419;0.140823;0.246466;0.266869;0.355284;0.375687;0.421481;0.441884;0.530298;0.550701;0.656345;0.676748;0.737585;0.757988;0.837867;0.858271;0.946685;0.967088;1.000000" dur="22.06s" repeatCount="indefinite"/>
 </use>
 </g>
 </g>
